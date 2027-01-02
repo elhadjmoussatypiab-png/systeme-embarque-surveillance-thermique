@@ -20,7 +20,8 @@ void setup()
   pinMode(ledB, OUTPUT);
   Serial.begin(9600);
   lcd.begin(16,2);
-  
+
+   monservo.write(0);
   lcd.setCursor(0,0);
   lcd.print("     BONJOUR");
   delay(2000);
